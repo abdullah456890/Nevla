@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>এক একান্ত প্রহরে — শুভ জন্মদিন, নাবিলা</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Design tokens & Bengali typography */
+    :root {
+      --bg-pitch: #070609;
+      --burgundy-main: #5e1928;
+      --burgundy-hover: #751f32;
+      --gold-antique: #d4af37;
+      --gold-soft: #ebd088;
+      --ivory-text: #f7f3eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background-color: var(--bg-pitch);
+      color: var(--ivory-text);
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-serif-bn {
+      font-family: 'Noto Serif Bengali', serif;
+    }
+
+    ::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(10, 12, 20, 0.8);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(212, 175, 55, 0.42);
+      border-radius: 9999px;
+    }
+
+    /* Burgundy gate button over pitch-black background */
+    .burgundy-gate-btn {
+      background-color: var(--burgundy-main);
+      color: #ffffff;
+      border: 1px solid rgba(255, 232, 236, 0.24);
+      box-shadow: 0 20px 52px rgba(94, 25, 40, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      transition: transform 0.22s ease, background-color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .burgundy-gate-btn:hover {
+      background-color: var(--burgundy-hover);
+      box-shadow: 0 24px 62px rgba(122, 31, 51, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    }
+    .burgundy-gate-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Formal dark glass panel */
+    .formal-glass {
+      background: rgba(13, 16, 26, 0.86);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 22px 58px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(235, 208, 136, 0.14);
+    }
+
+    /* Antique gold primary button */
+    .gold-btn {
+      background: linear-gradient(135deg, #ebd088 0%, #d4af37 55%, #b18920 100%);
+      color: #070609;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .gold-btn:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 12px 30px rgba(212, 175, 55, 0.42);
+    }
+    .gold-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Face-to-face cloud / scroll speech bubbles */
+    .cloud-scroll-bubble {
+      background: linear-gradient(165deg, rgba(250, 244, 233, 0.97) 0%, rgba(235, 222, 198, 0.96) 100%);
+      color: #1f1710;
+      border: 1px solid rgba(212, 175, 55, 0.75);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.72), inset 0 0 18px rgba(194, 162, 106, 0.25);
+      border-radius: 24px 24px 22px 8px;
+    }
+
+    .cloud-scroll-bubble-girl {
+      background: linear-gradient(165deg, rgba(238, 246, 255, 0.97) 0%, rgba(216, 231, 252, 0.96) 100%);
+      color: #111e36;
+      border: 1px solid rgba(147, 197, 253, 0.75);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.72), inset 0 0 18px rgba(96, 165, 250, 0.22);
+      border-radius: 24px 24px 8px 22px;
+    }
+
+    /* Distinct silent state badge & option #3 */
+    .silent-moment-badge {
+      background: rgba(14, 20, 36, 0.86);
+      border: 1px dashed rgba(147, 197, 253, 0.5);
+      color: #dbeafe;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+    }
+
+    .silent-choice-card {
+      background: linear-gradient(135deg, rgba(22, 31, 52, 0.92) 0%, rgba(13, 19, 34, 0.95) 100%);
+      border: 1px dashed rgba(147, 197, 253, 0.5);
+      color: #c7defc;
+      font-style: italic;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+    }
+    .silent-choice-card:hover {
+      border-color: #93c5fd;
+      background: linear-gradient(135deg, rgba(30, 42, 70, 0.96) 0%, rgba(17, 25, 44, 0.97) 100%);
+    }
+
+    /* Vintage letter envelopes (open vs sealed locked) */
+    .vintage-envelope-open {
+      position: relative;
+      background: linear-gradient(160deg, #f4ead6 0%, #e5d2af 58%, #d4ba8d 100%);
+      color: #24190e;
+      border: 1px solid #b58740;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      overflow: hidden;
+    }
+    .vintage-envelope-open::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 44px;
+      background: linear-gradient(180deg, rgba(168, 126, 62, 0.3) 0%, rgba(168, 126, 62, 0.05) 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-bottom: 1px solid rgba(138, 98, 40, 0.25);
+      pointer-events: none;
+    }
+
+    .vintage-envelope-locked {
+      position: relative;
+      background: linear-gradient(160deg, #231a16 0%, #16100d 60%, #0f0b09 100%);
+      color: #d6c3a5;
+      border: 1px solid rgba(196, 154, 88, 0.36);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(235, 208, 136, 0.12);
+      overflow: hidden;
+    }
+    .vintage-envelope-locked::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 42px;
+      background: linear-gradient(180deg, rgba(180, 136, 68, 0.22) 0%, rgba(180, 136, 68, 0.03) 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      pointer-events: none;
+    }
+
+    .wax-seal-badge {
+      background: radial-gradient(circle at 35% 35%, #9f1d22 0%, #6d1014 70%, #45090c 100%);
+      border: 1px solid rgba(254, 202, 202, 0.38);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.58), inset 0 1px 2px rgba(255, 255, 255, 0.25);
+    }
+
+    /* Open letter parchment sheet */
+    .parchment-sheet {
+      background-color: #f6f1e7;
+      background-image:
+        radial-gradient(rgba(155, 118, 56, 0.08) 1px, transparent 0),
+        linear-gradient(180deg, rgba(236, 224, 202, 0.45) 0%, rgba(246, 241, 231, 0.99) 100%);
+      background-size: 22px 22px, 100% 100%;
+      color: #211a12;
+      border: 1px solid rgba(212, 175, 55, 0.58);
+      box-shadow: 0 28px 75px rgba(0, 0, 0, 0.9), inset 0 0 42px rgba(196, 168, 120, 0.28);
+    }
+
+    @keyframes gentleFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    .animate-fade-up {
+      animation: gentleFadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes popEnvelope {
+      from {
+        opacity: 0;
+        transform: scale(0.92) translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+    .animate-pop-envelope {
+      opacity: 0;
+      animation: popEnvelope 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    #evadeNearbyBtn {
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+      touch-action: manipulation;
+    }
+
+    .scene-fade-in {
+      transition: opacity 1.1s ease-in-out, transform 1.1s ease-out;
+    }
+  </style>
+</head>
+<body class="relative flex flex-col justify-between selection:bg-amber-400/30 selection:text-amber-200">
+
+  <!-- ==================== 1. OPENING GATE (PITCH BLACK + BURGUNDY BUTTON) ==================== -->
+  <div id="openingGateScreen" class="fixed inset-0 z-50 bg-[#070609] flex flex-col items-center justify-center px-5 text-center">
+    <button
+      id="enterProhoreBtn"
+      type="button"
+      onclick="handleOpeningGateTap()"
+      class="burgundy-gate-btn px-8 py-4 sm:px-11 sm:py-5 rounded-2xl text-lg sm:text-2xl font-medium tracking-wide text-white animate-fade-up cursor-pointer"
+    >
+      এক একান্ত প্রহরে যাওয়া যাক
+    </button>
+  </div>
+
+  <!-- ==================== 2. WINTER FOG, ROAD & FLICKERING LAMPPOST CANVAS ==================== -->
+  <canvas id="atmosphereCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-0 transition-opacity duration-1000"></canvas>
+
+  <!-- Subtle Edge Vignette -->
+  <div id="sceneVignette" class="fixed inset-0 pointer-events-none z-0 opacity-0 transition-opacity duration-1000" style="background: radial-gradient(circle at 50% 44%, transparent 22%, rgba(7, 6, 9, 0.88) 100%);"></div>
+
+  <!-- ==================== TOP BAR: TITLE, MUSIC & ADMIN ==================== -->
+  <header id="topHeaderBar" class="hidden relative z-30 w-full max-w-5xl mx-auto px-4 sm:px-6 pt-4 pb-2 flex items-center justify-between animate-fade-up">
+    <div class="flex items-center gap-2.5">
+      <span class="w-2 h-2 rounded-full bg-[#d4af37] shadow-[0_0_10px_#d4af37]"></span>
+      <div>
+        <h1 class="font-serif-bn text-base sm:text-xl font-semibold text-[#ebd088]">এক একান্ত প্রহরে</h1>
+        <p id="syncStatusSubtext" class="text-[11px] text-slate-400">নাবিলার জন্মদিনের সন্ধ্যা • লোকাল সিংক সক্রিয়</p>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <!-- Music Toggle Button -->
+      <button id="musicControlBtn" type="button" onclick="toggleAudioPlayback()" class="formal-glass px-3.5 py-1.5 rounded-full flex items-center gap-2 text-xs text-[#ebd088] hover:border-[#d4af37] transition cursor-pointer">
+        <span id="musicBtnIcon">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <span id="musicBtnText" class="hidden sm:inline">আবহ সংগীত</span>
+      </button>
+
+      <!-- Admin Panel Lock Icon (PIN: 2026) -->
+      <button type="button" onclick="openAdminModal()" class="p-2 rounded-full formal-glass text-slate-300 hover:text-[#ebd088] hover:border-[#d4af37] transition cursor-pointer" title="অ্যাডমিন প্যানেল">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN INTERACTIVE STAGE ==================== -->
+  <main id="mainStoryStage" class="hidden relative z-10 flex-1 flex flex-col justify-between w-full max-w-5xl mx-auto px-3 sm:px-6 pb-6 pt-1">
+
+    <!-- VISUAL STAGE: SPEECH BUBBLES + REAR-VIEW CHARACTERS / BENCH -->
+    <div id="visualStageArea" class="relative w-full flex-1 min-h-[270px] sm:min-h-[340px] flex flex-col items-center justify-end select-none">
+
+      <!-- Face-to-Face Parchment/Cloud Speech Bubbles Beside Boy & Girl -->
+      <div id="faceToFaceBubblesOverlay" class="hidden w-full flex flex-col sm:flex-row items-center sm:items-end justify-between gap-3 px-1 sm:px-4 mb-auto mt-1 z-20 pointer-events-auto">
+
+        <!-- Boy's Speech Bubble (Left) -->
+        <div id="boyBubbleWrapper" class="opacity-0 transition-all duration-500 w-full sm:w-[47%] max-w-sm">
+          <div class="cloud-scroll-bubble p-3.5 sm:p-4 relative">
+            <div class="text-[10px] font-semibold tracking-wider text-amber-900/75 mb-1">
+              হলুদ পাঞ্জাবি
+            </div>
+            <p id="boyBubbleText" class="font-serif-bn text-xs sm:text-sm leading-relaxed text-[#1f1710]"></p>
+          </div>
+        </div>
+
+        <!-- Girl's Speech Bubble + Choices Beside Girl (Right) -->
+        <div id="girlBubbleWrapper" class="opacity-0 transition-all duration-500 w-full sm:w-[49%] max-w-md flex flex-col gap-2">
+          <div id="girlSpeechBox" class="hidden cloud-scroll-bubble-girl p-3.5 sm:p-4">
+            <div class="text-[10px] font-semibold tracking-wider text-blue-900/75 mb-1">
+              নীল শাড়ি • নাবিলা
+            </div>
+            <p id="girlBubbleText" class="font-serif-bn text-xs sm:text-sm leading-relaxed text-[#111e36]"></p>
+          </div>
+
+          <!-- Silent Action Note for Option #3 -->
+          <div id="girlSilentBox" class="hidden silent-moment-badge rounded-2xl px-3.5 py-2.5">
+            <div class="text-[10px] font-semibold tracking-wider text-sky-300/85 mb-0.5">
+              নীরবতা • নাবিলা
+            </div>
+            <p id="girlSilentText" class="font-serif-bn text-xs sm:text-sm italic leading-relaxed text-slate-100"></p>
+          </div>
+
+          <!-- Interactive Choices Container -->
+          <div id="girlChoicesContainer" class="flex flex-col gap-1.5"></div>
+        </div>
+
+      </div>
+
+      <!-- STANDING REAR-VIEW SCENE: BOY IN YELLOW PUNJABI (LEFT) & GIRL IN BLUE SAREE (RIGHT) -->
+      <div id="standingCharactersWrap" class="scene-fade-in opacity-0 translate-y-3 relative w-full max-w-[330px] sm:max-w-[390px] h-[205px] sm:h-[250px] flex items-end justify-center pointer-events-none">
+        <svg viewBox="0 0 360 255" class="w-full h-full overflow-visible drop-shadow-[0_20px_28px_rgba(0,0,0,0.9)]">
+          <defs>
+            <linearGradient id="yellowPunjabiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#facc15" />
+              <stop offset="52%" stop-color="#eab308" />
+              <stop offset="100%" stop-color="#854d0e" />
+            </linearGradient>
+            <linearGradient id="blueSareeGrad" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#3b82f6" />
+              <stop offset="48%" stop-color="#1d4ed8" />
+              <stop offset="100%" stop-color="#0f172a" />
+            </linearGradient>
+            <linearGradient id="goldZariGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fef08a" />
+              <stop offset="50%" stop-color="#d4af37" />
+              <stop offset="100%" stop-color="#78350f" />
+            </linearGradient>
+            <linearGradient id="hairShadowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#1e293b" />
+              <stop offset="55%" stop-color="#070a12" />
+              <stop offset="100%" stop-color="#020306" />
+            </linearGradient>
+            <radialGradient id="groundShadowGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(0,0,0,0.9)" />
+              <stop offset="70%" stop-color="rgba(0,0,0,0.45)" />
+              <stop offset="100%" stop-color="rgba(0,0,0,0)" />
+            </radialGradient>
+          </defs>
+
+          <ellipse cx="135" cy="244" rx="42" ry="7" fill="url(#groundShadowGrad)" />
+          <ellipse cx="222" cy="244" rx="46" ry="7" fill="url(#groundShadowGrad)" />
+
+          <!-- BOY (LEFT) - YELLOW PUNJABI, TURNED SLIGHTLY TOWARD GIRL -->
+          <g>
+            <path d="M116 174 L113 240 L128 240 L133 188 L139 240 L153 240 L150 174 Z" fill="#cbd5e1" opacity="0.88" />
+            <path d="M110 239 Q120 237 129 240 L128 244 L109 244 Z" fill="#181512" />
+            <path d="M138 240 Q147 237 156 239 L157 244 L138 244 Z" fill="#181512" />
+            <path d="M107 93 Q133 85 158 94 L163 142 L160 190 Q134 194 107 189 L105 142 Z" fill="url(#yellowPunjabiGrad)" />
+            <path d="M122 101 Q124 145 120 186" stroke="#713f12" stroke-width="1.2" fill="none" opacity="0.5" />
+            <path d="M144 100 Q142 143 146 185" stroke="#713f12" stroke-width="1.2" fill="none" opacity="0.45" />
+            <path d="M107 93 Q133 85 158 94" stroke="#fef08a" stroke-width="1.8" fill="none" opacity="0.72" />
+            <path d="M107 94 Q97 122 103 153 Q106 161 112 159 L114 131 Z" fill="#ca8a04" />
+            <path d="M158 95 Q166 121 161 150 L153 148 Q155 123 151 101 Z" fill="#a16207" />
+            <path d="M128 79 L139 79 L141 91 L126 91 Z" fill="#b47b56" />
+            <path d="M120 65 C119 49, 134 43, 146 50 C153 55, 154 67, 149 76 C145 83, 134 84, 126 80 C121 77, 120 71, 120 65 Z" fill="url(#hairShadowGrad)" />
+            <path d="M123 52 Q136 44 148 53" stroke="#ebd088" stroke-width="1.3" fill="none" opacity="0.7" />
+            <path d="M148 65 Q152 70 147 76" stroke="#d49b72" stroke-width="2" fill="none" stroke-linecap="round" />
+          </g>
+
+          <!-- GIRL (RIGHT) - BLUE SAREE, GESTURING AS SHE SPEAKS -->
+          <g>
+            <path d="M198 139 L191 241 Q222 245 250 241 L244 139 Z" fill="url(#blueSareeGrad)" />
+            <path d="M191 236 Q222 240 250 236 L250 241 Q222 245 191 241 Z" fill="url(#goldZariGrad)" opacity="0.92" />
+            <path d="M214 145 L211 239" stroke="#0f172a" stroke-width="1.4" opacity="0.65" />
+            <path d="M222 145 L221 240" stroke="#0f172a" stroke-width="1.4" opacity="0.65" />
+            <path d="M230 145 L232 239" stroke="#0f172a" stroke-width="1.4" opacity="0.55" />
+            <path d="M201 98 Q221 92 241 99 L244 139 Q222 143 199 139 Z" fill="#1e3a8a" />
+            <path d="M244 141 C232 123, 214 107, 200 97 L193 102 C188 131, 185 165, 189 193 Q199 195 205 185 C206 161, 212 141, 244 141 Z" fill="url(#blueSareeGrad)" />
+            <path d="M244 141 C232 123, 214 107, 200 97" stroke="url(#goldZariGrad)" stroke-width="2.6" fill="none" />
+            <path d="M193 102 C188 131, 185 165, 189 193" stroke="url(#goldZariGrad)" stroke-width="2.2" fill="none" />
+            <path d="M200 97 Q220 91 240 98" stroke="#93c5fd" stroke-width="1.3" fill="none" opacity="0.6" />
+            <path d="M199 100 Q191 121 196 141" stroke="#c68b63" stroke-width="5.5" stroke-linecap="round" fill="none" />
+            <path d="M241 100 Q255 111 261 95 Q264 87 260 80" stroke="#c68b63" stroke-width="5.5" stroke-linecap="round" fill="none" />
+            <path d="M260 80 Q257 74 260 71 M260 80 Q263 73 265 72 M260 80 Q266 76 267 78" stroke="#deb08e" stroke-width="2" stroke-linecap="round" fill="none" />
+            <circle cx="261" cy="84" r="2.8" stroke="#facc15" stroke-width="1.4" fill="none" />
+            <path d="M216 83 L226 83 L227 95 L215 95 Z" fill="#c68b63" />
+            <path d="M207 65 C206 49, 224 44, 234 52 C241 59, 241 79, 237 105 C234 121, 228 131, 221 133 C213 131, 207 119, 205 101 C204 83, 206 73, 207 65 Z" fill="url(#hairShadowGrad)" />
+            <path d="M208 61 Q220 45 233 54" stroke="#ebd088" stroke-width="1.4" fill="none" opacity="0.7" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- BENCH REAR-VIEW SCENE UNDER GOLDEN LAMPPOST -->
+      <div id="benchCharactersWrap" class="hidden scene-fade-in opacity-0 w-full max-w-[390px] sm:max-w-[450px] h-[220px] sm:h-[265px] flex items-end justify-center pointer-events-none">
+        <svg viewBox="0 0 420 265" class="w-full h-full overflow-visible drop-shadow-[0_22px_32px_rgba(0,0,0,0.92)]">
+          <defs>
+            <radialGradient id="benchLightCone" cx="50%" cy="15%" r="75%">
+              <stop offset="0%" stop-color="rgba(255, 224, 130, 0.42)" />
+              <stop offset="48%" stop-color="rgba(212, 175, 55, 0.14)" />
+              <stop offset="100%" stop-color="rgba(212, 175, 55, 0)" />
+            </radialGradient>
+            <linearGradient id="benchTimber" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#4e3423" />
+              <stop offset="100%" stop-color="#24160d" />
+            </linearGradient>
+          </defs>
+
+          <!-- Lamppost & Warm Light Cone -->
+          <polygon points="315,24 125,250 395,250" fill="url(#benchLightCone)" />
+          <rect x="312" y="24" width="5" height="226" fill="#0d1320" />
+          <path d="M302 250 L327 250 L322 237 L307 237 Z" fill="#0d1320" />
+          <polygon points="304,24 325,24 321,10 308,10" fill="#fef08a" />
+          <polygon points="301,10 328,10 314.5,2" fill="#0d1320" />
+          <circle cx="314.5" cy="18" r="25" fill="rgba(255, 224, 130, 0.32)" />
+
+          <ellipse cx="205" cy="252" rx="118" ry="9" fill="url(#groundShadowGrad)" />
+
+          <!-- Bench -->
+          <rect x="108" y="194" width="7" height="56" fill="#111827" />
+          <rect x="295" y="194" width="7" height="56" fill="#111827" />
+          <rect x="102" y="158" width="206" height="9" rx="2" fill="url(#benchTimber)" />
+          <rect x="102" y="172" width="206" height="9" rx="2" fill="url(#benchTimber)" />
+          <rect x="100" y="192" width="210" height="10" rx="2" fill="#362216" />
+
+          <!-- Seated Boy (Left) -->
+          <g>
+            <path d="M148 201 L146 246 L159 246 L162 202 Z" fill="#cbd5e1" opacity="0.82" />
+            <path d="M167 202 L169 246 L182 246 L181 201 Z" fill="#cbd5e1" opacity="0.82" />
+            <path d="M138 120 Q164 112 187 121 L191 194 Q164 198 137 194 Z" fill="url(#yellowPunjabiGrad)" />
+            <path d="M138 120 Q164 112 187 121" stroke="#fef08a" stroke-width="1.6" fill="none" opacity="0.7" />
+            <path d="M138 122 Q128 148 136 174" stroke="#ca8a04" stroke-width="8" stroke-linecap="round" fill="none" />
+            <path d="M186 122 Q198 140 202 158" stroke="#a16207" stroke-width="7.5" stroke-linecap="round" fill="none" />
+            <path d="M159 106 L169 106 L170 118 L158 118 Z" fill="#b47b56" />
+            <path d="M151 92 C150 77, 165 71, 177 78 C184 83, 185 95, 180 103 C176 110, 165 111, 157 107 C152 104, 151 98, 151 92 Z" fill="url(#hairShadowGrad)" />
+            <path d="M154 79 Q167 72 179 81" stroke="#ebd088" stroke-width="1.3" fill="none" opacity="0.7" />
+          </g>
+
+          <!-- Seated Girl (Right) -->
+          <g>
+            <path d="M214 162 L210 244 Q238 248 266 244 L260 162 Z" fill="url(#blueSareeGrad)" />
+            <path d="M210 239 Q238 243 266 239 L266 244 Q238 248 210 244 Z" fill="url(#goldZariGrad)" opacity="0.92" />
+            <path d="M216 123 Q236 117 255 124 L259 164 Q237 168 214 164 Z" fill="#1e3a8a" />
+            <path d="M258 164 C246 146, 229 132, 215 122 L209 127 C204 152, 203 178, 207 200 Q216 202 221 192 C222 174, 228 164, 258 164 Z" fill="url(#blueSareeGrad)" />
+            <path d="M258 164 C246 146, 229 132, 215 122" stroke="url(#goldZariGrad)" stroke-width="2.4" fill="none" />
+            <path d="M215 122 Q235 116 254 123" stroke="#93c5fd" stroke-width="1.3" fill="none" opacity="0.65" />
+            <path d="M215 125 Q207 146 214 164" stroke="#c68b63" stroke-width="5" stroke-linecap="round" fill="none" />
+            <path d="M255 125 Q263 146 256 164" stroke="#c68b63" stroke-width="5" stroke-linecap="round" fill="none" />
+            <path d="M231 108 L240 108 L241 120 L230 120 Z" fill="#c68b63" />
+            <path d="M222 91 C221 76, 238 71, 248 79 C255 86, 255 105, 251 130 C248 145, 242 154, 235 156 C228 154, 222 142, 220 125 C219 108, 221 98, 222 91 Z" fill="url(#hairShadowGrad)" />
+            <path d="M223 87 Q235 72 247 81" stroke="#ebd088" stroke-width="1.4" fill="none" opacity="0.72" />
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- BIRTHDAY GREETING CARD + NEARBY 5-TAP EVADING BUTTON -->
+    <section id="birthdayGreetingCard" class="hidden w-full max-w-xl mx-auto my-auto animate-fade-up">
+      <div class="formal-glass rounded-3xl p-6 sm:p-8 text-center flex flex-col items-center gap-3.5">
+        <span class="px-3.5 py-1 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/30 text-[11px] tracking-widest text-[#ebd088]">
+          শীতের সন্ধ্যা • জন্মদিনের প্রহর
+        </span>
+
+        <h2 id="bdayHeadingText" class="font-serif-bn text-2xl sm:text-4xl font-bold text-[#ebd088]">
+          শুভ জন্মদিন, নাবিলা।
+        </h2>
+
+        <p id="bdayPoeticText" class="font-serif-bn text-sm sm:text-base text-[#f7f3eb]/92 leading-loose max-w-md">
+          এই কুয়াশায় মাখা নিয়নের আবছা আলোয় যদি কয়েক মুহুর্ত পাশাপাশি দুয়েক কদম পাড়ি দেয়া যাইতো, খুব একটা মন্দ হতোনা বটে।
+        </p>
+
+        <!-- Safe Tight Box: shifts within visible screen bounds for 4 taps and advances on 5th tap -->
+        <div class="relative w-full h-[112px] flex items-center justify-center mt-1">
+          <button
+            id="evadeNearbyBtn"
+            type="button"
+            class="gold-btn px-6 py-3 rounded-full text-xs sm:text-sm tracking-wide cursor-pointer select-none"
+          >
+            পরবর্তী জায়গাতে যাওয়া যাক →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NORMAL STEP-BY-STEP BACK NAVIGATION BAR -->
+    <div id="dialogueBottomBar" class="hidden w-full max-w-3xl mx-auto mt-2 flex items-center justify-between gap-3">
+      <button type="button" onclick="handleNormalBackNavigation()" class="formal-glass px-4 py-2 rounded-full text-xs sm:text-sm text-slate-200 hover:text-[#ebd088] hover:border-[#d4af37] transition cursor-pointer">
+        ← ফিরে যান
+      </button>
+      <span id="currentStageIndicator" class="text-[11px] text-slate-400"></span>
+    </div>
+
+  </main>
+
+  <!-- ==================== 3. VINTAGE 18-LETTER ENVELOPE OVERLAY ==================== -->
+  <div id="lettersPopUpOverlay" class="hidden fixed inset-0 z-40 bg-[#070609]/95 backdrop-blur-md flex flex-col overflow-y-auto">
+
+    <!-- Top Bar with Clear Back Button -->
+    <div class="w-full max-w-5xl mx-auto px-4 sm:px-6 pt-5 pb-3.5 flex items-center justify-between gap-3 sticky top-0 z-20 bg-[#070609]/92 backdrop-blur-md border-b border-[#d4af37]/20">
+      <div>
+        <span class="text-[10px] uppercase tracking-[0.22em] text-[#d4af37] block">একান্ত প্রহরের ডাকঘর • ১৮টি খাম</span>
+        <h2 class="font-serif-bn text-lg sm:text-2xl font-semibold text-[#ebd088]">
+          তোমার জন্য রাখা চিঠিগুলো
+        </h2>
+      </div>
+
+      <button type="button" onclick="closeLettersOverlay()" class="formal-glass px-4 py-2 rounded-full text-xs sm:text-sm text-[#ebd088] hover:border-[#d4af37] transition cursor-pointer">
+        ← ফিরে যান
+      </button>
+    </div>
+
+    <!-- 18 VINTAGE ENVELOPES GRID (ONLY LETTER 1 OPEN, LETTERS 2-18 COMPLETELY CONCEALED & SEALED) -->
+    <div id="lettersGridView" class="w-full max-w-5xl mx-auto px-4 sm:px-6 py-7 flex-1 flex items-center">
+      <div id="lettersGridCards" class="w-full grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5 sm:gap-4"></div>
+    </div>
+
+    <!-- SINGLE OPEN LETTER PARCHMENT READER -->
+    <div id="openLetterView" class="hidden w-full max-w-2xl mx-auto px-4 sm:px-6 py-6 my-auto animate-fade-up">
+      <div class="parchment-sheet rounded-3xl p-6 sm:p-10">
+        <div class="flex items-center justify-between border-b border-amber-900/15 pb-4 mb-5">
+          <button type="button" onclick="returnToLettersGridView()" class="px-4 py-2 rounded-full bg-amber-950/10 hover:bg-amber-950/20 text-amber-950 font-semibold text-xs sm:text-sm transition cursor-pointer">
+            ← ফিরে যান
+          </button>
+          <span id="readerLetterDate" class="font-serif-bn text-xs text-amber-900/75"></span>
+        </div>
+
+        <h3 id="readerLetterTitle" class="font-serif-bn text-xl sm:text-2xl font-bold text-amber-950 mb-4"></h3>
+        <div id="readerLetterBody" class="font-serif-bn text-sm sm:text-base text-stone-800 leading-loose whitespace-pre-line"></div>
+
+        <div class="mt-8 pt-4 border-t border-amber-900/15 flex items-center justify-between">
+          <span id="readerLetterSign" class="font-serif-bn italic text-sm text-amber-950/85"></span>
+          <button type="button" onclick="returnToLettersGridView()" class="text-xs font-semibold text-amber-900 hover:underline cursor-pointer">
+            সব চিঠিতে ফিরে যান →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOCKED LETTER PASSKEY MODAL (NO TITLE/HINT + BANGLA WAITING MESSAGE) -->
+    <div id="lockedLetterView" class="hidden w-full max-w-md mx-auto px-4 sm:px-6 py-6 my-auto animate-fade-up">
+      <div class="formal-glass rounded-3xl p-6 sm:p-8 border border-[#d4af37]/35">
+        <div class="flex items-center justify-between border-b border-[#d4af37]/20 pb-4 mb-5">
+          <button type="button" onclick="returnToLettersGridView()" class="px-3.5 py-1.5 rounded-full bg-[#070609]/80 hover:bg-[#131829] text-[#ebd088] text-xs sm:text-sm border border-[#d4af37]/25 transition cursor-pointer">
+            ← ফিরে যান
+          </button>
+          <span id="lockedCardNumberTag" class="text-xs text-[#d4af37] font-medium">গোপন খাম</span>
+        </div>
+
+        <div class="text-center">
+          <div class="wax-seal-badge w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4 text-[#ebd088]">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+            </svg>
+          </div>
+
+          <p class="font-serif-bn text-sm sm:text-base text-[#f7f3eb] leading-relaxed mb-5">
+            একটু অপেক্ষা করুন... অপেক্ষার প্রহর অবসান হলেই এই চিঠিটি খোলার সুযোগ পাবেন। হাতে পাওয়া পাসকিটি নিচে লিখুন:
+          </p>
+
+          <form onsubmit="verifyLockedLetterPasskey(event)" class="flex flex-col gap-3">
+            <input
+              type="text"
+              id="lockedPasskeyInput"
+              autocomplete="off"
+              placeholder="গোপন পাসকি লিখুন..."
+              class="w-full px-4 py-3 rounded-xl bg-[#070609]/90 border border-[#d4af37]/30 focus:border-[#d4af37] focus:outline-none text-center text-sm text-[#ebd088] placeholder-slate-500 tracking-wider"
+            />
+            <button type="submit" class="gold-btn w-full py-3 rounded-xl text-sm cursor-pointer">
+              চিঠি আনলক করুন
+            </button>
+          </form>
+
+          <p id="lockedPasskeyFeedback" class="mt-3 text-xs text-rose-300 min-h-[18px]"></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ==================== 4. PROTECTED ADMIN DASHBOARD (PIN: 2026) & FIREBASE SYNC ==================== -->
+  <div id="adminModalOverlay" class="hidden fixed inset-0 z-50 bg-[#050408]/92 backdrop-blur-lg flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="formal-glass rounded-3xl w-full max-w-3xl p-5 sm:p-7 my-auto max-h-[90vh] overflow-y-auto">
+
+      <div class="flex items-center justify-between border-b border-[#d4af37]/20 pb-3.5 mb-5">
+        <div>
+          <h2 class="font-serif-bn text-lg sm:text-xl font-semibold text-[#ebd088]">অ্যাডমিন প্যানেল ও লাইভ সিংক</h2>
+          <p class="text-[11px] text-slate-400">নাবিলার কার্যক্রম, নির্বাচিত উত্তর, মিউজিক লিংক, পাসকি ও Firebase সিংক</p>
+        </div>
+        <button type="button" onclick="closeAdminModal()" class="p-2 rounded-full bg-[#070609] hover:bg-slate-800 text-slate-300 border border-slate-700/60 transition cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- PIN Login Box -->
+      <div id="adminLoginBox" class="py-6 max-w-xs mx-auto text-center">
+        <p class="text-xs sm:text-sm text-slate-300 mb-4">অ্যাডমিন প্যানেলে প্রবেশ করতে পিন দিন</p>
+        <form onsubmit="handleAdminLogin(event)" class="flex flex-col gap-3">
+          <input
+            type="password"
+            id="adminPinInput"
+            placeholder="পিন লিখুন..."
+            class="px-4 py-3 rounded-xl bg-[#070609] border border-[#d4af37]/30 focus:border-[#d4af37] focus:outline-none text-center tracking-widest text-[#ebd088]"
+          />
+          <button type="submit" class="gold-btn py-2.5 rounded-xl text-sm cursor-pointer">প্রবেশ করুন</button>
+        </form>
+        <p id="adminPinError" class="text-xs text-rose-400 mt-2.5 min-h-[16px]"></p>
+      </div>
+
+      <!-- Authenticated Dashboard -->
+      <div id="adminDashboardBody" class="hidden flex flex-col gap-5">
+
+        <!-- Most Visited Highlights -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div class="bg-[#070609]/85 border border-[#d4af37]/30 rounded-2xl p-4">
+            <span class="text-[11px] text-[#d4af37] font-medium">সবচেয়ে বেশি বার দেখা হয়েছে</span>
+            <div id="adminTopVisitedName" class="text-base sm:text-lg font-semibold text-[#f7f3eb] mt-1">—</div>
+            <div id="adminTopVisitedCount" class="text-xs text-slate-400 mt-0.5">০ বার</div>
+          </div>
+
+          <div class="bg-[#070609]/85 border border-[#d4af37]/30 rounded-2xl p-4">
+            <span class="text-[11px] text-[#ebd088] font-medium">সবচেয়ে বেশি খোলা চিঠি</span>
+            <div id="adminTopLetterName" class="text-base sm:text-lg font-semibold text-[#f7f3eb] mt-1">—</div>
+            <div id="adminTopLetterCount" class="text-xs text-slate-400 mt-0.5">০ বার</div>
+          </div>
+        </div>
+
+        <!-- Remote Audio Link Control -->
+        <div class="bg-[#070609]/85 border border-[#d4af37]/30 rounded-2xl p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div>
+              <h3 class="text-xs sm:text-sm font-semibold text-[#ebd088]">আবহ সংগীত লিংক</h3>
+              <p class="text-[11px] text-slate-400">সরাসরি অডিও (.mp3) লিংক সেভ করলে নাবিলার প্লেয়ারে এই গানটি বাজবে।</p>
+            </div>
+            <span id="firebaseBadgeStatus" class="text-[11px] px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+              লোকাল মোড
+            </span>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input
+              type="url"
+              id="adminMusicUrlInput"
+              placeholder="https://files.catbox.moe/jzbk42.mp3"
+              class="flex-1 px-3.5 py-2.5 rounded-xl bg-[#0d121e] border border-[#d4af37]/25 focus:border-[#d4af37] focus:outline-none text-xs text-[#f7f3eb]"
+            />
+            <button type="button" onclick="saveRemoteMusicLink()" class="gold-btn px-4 py-2.5 rounded-xl text-xs shrink-0 cursor-pointer">
+              লিংক সেভ ও সিংক করুন
+            </button>
+          </div>
+          <p id="adminMusicSaveMsg" class="text-[11px] text-emerald-300 min-h-[14px]"></p>
+        </div>
+
+        <!-- Firebase Configuration Box -->
+        <div class="bg-[#070609]/85 border border-slate-800 rounded-2xl p-4 flex flex-col gap-2.5">
+          <h3 class="text-xs sm:text-sm font-semibold text-[#ebd088]">Firebase কনফিগারেশন সংযোগ</h3>
+          <p class="text-[11px] text-slate-400">
+            আপনার Firebase প্রজেক্টের JSON কনফিগ নিচে পেস্ট করে সেভ করলে লাইভ সিংক সক্রিয় হবে।
+          </p>
+          <textarea
+            id="adminFirebaseConfigInput"
+            rows="3"
+            placeholder='{"apiKey":"...","authDomain":"...","projectId":"...","storageBucket":"...","messagingSenderId":"...","appId":"..."}'
+            class="w-full p-3 rounded-xl bg-[#0d121e] border border-slate-700 focus:border-[#d4af37] focus:outline-none text-[11px] font-mono text-slate-200"
+          ></textarea>
+          <div class="flex items-center justify-between gap-2">
+            <span id="adminFirebaseSaveMsg" class="text-[11px] text-emerald-300"></span>
+            <button type="button" onclick="saveFirebaseConfigFromAdmin()" class="px-4 py-2 rounded-xl bg-[#192338] hover:bg-[#23314d] text-[#ebd088] border border-[#d4af37]/30 text-xs transition cursor-pointer">
+              Firebase কানেক্ট করুন
+            </button>
+          </div>
+        </div>
+
+        <!-- Ranked Visit Counts Across All Sections & 18 Letters -->
+        <div class="bg-[#070609]/75 border border-slate-800 rounded-2xl p-4">
+          <h3 class="text-xs sm:text-sm font-semibold text-[#ebd088] mb-3">
+            প্রতিটি ধাপ ও চিঠিতে প্রবেশের হিসাব (সর্বোচ্চ থেকে সর্বনিম্ন)
+          </h3>
+          <div id="adminRankedVisitsList" class="flex flex-col gap-2 max-h-[230px] overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- Selected Choices & Recent Activity Log -->
+        <div class="bg-[#070609]/75 border border-slate-800 rounded-2xl p-4">
+          <h3 class="text-xs sm:text-sm font-semibold text-[#ebd088] mb-3">
+            নাবিলার নির্বাচিত উত্তর ও সাম্প্রতিক কার্যক্রম
+          </h3>
+          <div id="adminActivityLogList" class="flex flex-col gap-2 max-h-[165px] overflow-y-auto pr-1 text-xs"></div>
+        </div>
+
+        <!-- Passkeys for the 17 Locked Letters (Letters 2 to 18) -->
+        <div class="bg-[#d4af37]/10 border border-[#d4af37]/25 rounded-2xl p-4">
+          <h3 class="text-xs sm:text-sm font-semibold text-[#ebd088] mb-1">
+            লক করা ১৭টি চিঠির পাসকি তালিকা (চিঠি ০২ থেকে ১৮ — শুধুমাত্র অ্যাডমিনের জন্য)
+          </h3>
+          <div id="adminLockedPasskeysGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs mt-2.5"></div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-800">
+          <button type="button" onclick="resetAdminStatistics()" class="text-xs px-3.5 py-2 rounded-xl bg-rose-950/60 hover:bg-rose-900/80 text-rose-200 border border-rose-800/50 transition cursor-pointer">
+            সব হিসাব রিসেট করুন
+          </button>
+          <button type="button" onclick="logoutAdminSession()" class="text-xs px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 transition cursor-pointer">
+            লগআউট
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Audio Element -->
+  <audio id="storyAudioPlayer" loop preload="auto"></audio>
+
+  <!-- ==================== STORY ENGINE & FIREBASE SYNC ==================== -->
+  <script type="module">
+    import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const ADMIN_PIN = "2026";
+    const DEFAULT_FIREBASE_CONFIG = null;
+
+    const DEFAULT_STORY_DATA = {
+      musicUrl: "https://files.catbox.moe/jzbk42.mp3",
+      openingButtonText: "এক একান্ত প্রহরে যাওয়া যাক",
+      birthdayTitle: "শুভ জন্মদিন, নাবিলা।",
+      birthdayPoem: "এই কুয়াশায় মাখা নিয়নের আবছা আলোয় যদি কয়েক মুহুর্ত পাশাপাশি দুয়েক কদম পাড়ি দেয়া যাইতো, খুব একটা মন্দ হতোনা বটে।",
+      nextPlaceButtonText: "পরবর্তী জায়গাতে যাওয়া যাক →",
+      initialBoyLine: "হ্যালো",
+      initialGirlLine: "হাই",
+      complimentBoyLine: "জানিনা আজ কেমন লাগছে তোমায়, হয়তো শুধু সুন্দর বলে তা প্রকাশ করা যায়না। তবে চাঁদ যে শুধু কুয়াশার আড়ালে লুকিয়েছে তা কিন্ত নয়, খানিকটা লজ্জাও পেয়েছে!",
+      girlChoices: [
+        {
+          id: "choice_1",
+          label: "১. এখন আবার শুরু করলা?",
+          silent: false,
+          girlReply: "এখন আবার শুরু করলা?",
+          boyReply: "আমার চোখে তুমি আবিষ্কার হও প্রতিদিনি প্রতিমুহূর্তে নতুন করে।"
+        },
+        {
+          id: "choice_2",
+          label: "২. কেনো অন্যদিন লাগেনা এত বিশেষ?",
+          silent: false,
+          girlReply: "কেনো অন্যদিন লাগেনা এত বিশেষ?",
+          boyReply: "আমার চোখে তুমি আবিষ্কার হও প্রতিদিনি প্রতিমুহূর্তে নতুন করে।"
+        },
+        {
+          id: "choice_3",
+          label: "৩. কিছু বলিতে পারলাম না, চুপ রইলাম। একবার তাকালাম আকাশের দিকে তারপর সেই মানুষটার দিকে.",
+          silent: true,
+          silentActionText: "কিছু বলিতে পারলাম না, চুপ রইলাম। একবার তাকালাম আকাশের দিকে তারপর সেই মানুষটার দিকে.",
+          boyReply: "চুপ করে রইলে যে।"
+        }
+      ],
+      shadeProposalBoyLine: "রাস্তার এই বিশালতায় হারিয়ে না গিয়ে কিছুক্ষন কি সেই গাছের ছায়াতলে এক হওয়া যায়না?",
+      shadeSingleReply: "হ্যাঁ চলো যাই",
+      benchBoyLine: "কিছু বলার ছিলো তোমায় নাবিলা..",
+      benchYesReply: "বলো..",
+      benchNoReply: "শুনতে চাই না",
+      benchNoBoyReaction: "একবার শুধু শুনেই দেখো না, খুব গোপন কিছু কথা আছে...",
+      letters: [
+        {
+          id: 1,
+          locked: false,
+          badge: "চিঠি ০১",
+          date: "জন্মদিনের সন্ধ্যা",
+          title: "প্রথম চিঠি: অপেক্ষার প্রহর",
+          content: "জানি না, আজ কী বলব। সারা বছর ধরে অপেক্ষা করেছি শুধু আজকের দিনটায় তোমাকে কিছু বলব বলে। অথচ আজ এসে মনে হচ্ছে, বলার মতো কত কথা জমে থাকলেও কিছুই যেন বলা হয়ে উঠছে না।\n\nজীবনের অনেক কিছুতেই নিজেকে দুর্ভাগা মনে হয়েছে। কিন্তু একটা জায়গায় এসে সব হিসাব থেমে যায়। আর সেটা হলে তুমি, নাবিলা।\n\nআচ্ছা, তুমি কি জানো ভালোবাসা মানে কী? নাবিলা, তুমি কি কখনো ভেবেছ, ভালোবাসা আসলে কী?\n\nসত্যি বলতে, আমিও জানি না। হয়তো ভালোবাসার কোনো নির্দিষ্ট সংজ্ঞা হয় না। হয়তো প্রতিদিন একটু একটু করে নিজেকে নতুনভাবে আবিষ্কার করার নামই ভালোবাসা।\n\nআচ্ছা, ভালোবাসা কি এমনও হতে পারে?\n\nভালোবাসা বলতে কি শুধুই হাত ধরে ঘুরে বেড়ানো? একসঙ্গে কাটানো কিছু সুন্দর মুহূর্ত? পাশাপাশি বসে গল্প করা, কিংবা একসঙ্গে পথ চলা?\n\nকেন, ভালোবাসা কি এমন হতে পারে না যে দুজনের পথ এখনো এক হয়নি, তবুও একজন দূর থেকে আরেকজনের জন্য অপেক্ষা করে যাচ্ছে? কোনো অভিযোগ ছাড়াই, কোনো নিশ্চয়তা ছাড়াই, শুধু একটুখানি আশাকে বুকে নিয়ে।\n\nযে অপেক্ষার শেষ খুঁজতে এতগুলো দিন, এতগুলো মুহূর্ত পেরিয়ে এসেছি, সেই অপেক্ষারও কি কোনো একদিন সুন্দর একটা সমাপ্তি হতে পারে না?",
+          signature: "— একান্ত প্রহরের সঙ্গী"
+        },
+        { id: 2, locked: true, passkey: "NABILA-02", title: "দ্বিতীয় চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 3, locked: true, passkey: "NABILA-03", title: "তৃতীয় চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 4, locked: true, passkey: "NABILA-04", title: "চতুর্থ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 5, locked: true, passkey: "NABILA-05", title: "পঞ্চম চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 6, locked: true, passkey: "NABILA-06", title: "ষষ্ঠ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 7, locked: true, passkey: "NABILA-07", title: "সপ্তম চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 8, locked: true, passkey: "NABILA-08", title: "অষ্টম চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 9, locked: true, passkey: "NABILA-09", title: "নবম চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 10, locked: true, passkey: "NABILA-10", title: "দশম চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 11, locked: true, passkey: "NABILA-11", title: "একাদশ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 12, locked: true, passkey: "NABILA-12", title: "দ্বাদশ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 13, locked: true, passkey: "NABILA-13", title: "ত্রয়োদশ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 14, locked: true, passkey: "NABILA-14", title: "চতুর্দশ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 15, locked: true, passkey: "NABILA-15", title: "পঞ্চদশ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 16, locked: true, passkey: "NABILA-16", title: "ষোড়শ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 17, locked: true, passkey: "NABILA-17", title: "সপ্তদশ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" },
+        { id: 18, locked: true, passkey: "NABILA-18", title: "অষ্টাদশ চিঠি", date: "পরবর্তী প্রহর", content: "এই চিঠিটি তোমার জন্য লেখা হয়েছে।", signature: "— একান্ত প্রহরে" }
+      ]
+    };
+
+    const STORY_DATA = JSON.parse(JSON.stringify(DEFAULT_STORY_DATA));
+
+    const LOCAL_ANALYTICS_KEY = "nabila_ek_ekanto_prohore_analytics_v3";
+    const LOCAL_FIREBASE_CFG_KEY = "nabila_ek_ekanto_firebase_cfg_v3";
+    const LOCAL_MUSIC_URL_KEY = "nabila_ek_ekanto_music_url_v3";
+
+    let firestoreDb = null;
+    let isFirebaseReady = false;
+    const SHARED_DOC_PATH = ["nabila_birthday_prohore", "shared_state"];
+
+    function getSavedFirebaseConfig() {
+      if (DEFAULT_FIREBASE_CONFIG && DEFAULT_FIREBASE_CONFIG.apiKey) {
+        return DEFAULT_FIREBASE_CONFIG;
+      }
+      try {
+        const raw = localStorage.getItem(LOCAL_FIREBASE_CFG_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return null;
+    }
+
+    function createEmptyAnalytics() {
+      const counts = {
+        "ওপেনিং গেট": 0,
+        "জন্মদিনের শুভেচ্ছা": 0,
+        "মুখোমুখি কথোপকথন": 0,
+        "ল্যাম্পপোস্ট বেঞ্চ দৃশ্য": 0,
+        "১৮টি চিঠির পাতা": 0
+      };
+      STORY_DATA.letters.forEach(item => {
+        const label = item.locked
+          ? `চিঠি ${String(item.id).padStart(2, "0")} (লক করা)`
+          : `চিঠি ${String(item.id).padStart(2, "0")}: ${item.title}`;
+        counts[label] = 0;
+      });
+      return {
+        counts,
+        unlockedLetterIds: [],
+        logs: []
+      };
+    }
+
+    function loadLocalAnalytics() {
+      const fallback = createEmptyAnalytics();
+      try {
+        const raw = localStorage.getItem(LOCAL_ANALYTICS_KEY);
+        if (!raw) return fallback;
+        const parsed = JSON.parse(raw);
+        return {
+          counts: { ...fallback.counts, ...(parsed.counts || {}) },
+          unlockedLetterIds: Array.isArray(parsed.unlockedLetterIds) ? parsed.unlockedLetterIds : [],
+          logs: Array.isArray(parsed.logs) ? parsed.logs : []
+        };
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    let currentAnalytics = loadLocalAnalytics();
+
+    function persistAnalytics(updated) {
+      currentAnalytics = updated;
+      try {
+        localStorage.setItem(LOCAL_ANALYTICS_KEY, JSON.stringify(updated));
+      } catch (e) {}
+
+      if (isFirebaseReady && firestoreDb) {
+        setDoc(
+          doc(firestoreDb, SHARED_DOC_PATH[0], SHARED_DOC_PATH[1]),
+          { analytics: updated, updatedAt: Date.now() },
+          { merge: true }
+        ).catch(() => {});
+      }
+
+      if (!document.getElementById("adminModalOverlay").classList.contains("hidden") && adminAuthenticated) {
+        renderAdminDashboard();
+      }
+    }
+
+    function trackEvent(sectionKey, logMessage) {
+      const next = {
+        counts: { ...currentAnalytics.counts },
+        unlockedLetterIds: [...currentAnalytics.unlockedLetterIds],
+        logs: [...currentAnalytics.logs]
+      };
+      next.counts[sectionKey] = (next.counts[sectionKey] || 0) + 1;
+      if (logMessage) {
+        const nowTime = new Date().toLocaleTimeString("bn-BD", { hour: "2-digit", minute: "2-digit" });
+        next.logs.unshift({ text: logMessage, time: nowTime });
+        if (next.logs.length > 60) next.logs.pop();
+      }
+      persistAnalytics(next);
+    }
+
+    async function initFirebaseSync() {
+      const savedMusic = localStorage.getItem(LOCAL_MUSIC_URL_KEY);
+      if (savedMusic !== null && savedMusic.trim() !== "") {
+        STORY_DATA.musicUrl = savedMusic.trim();
+      } else {
+        STORY_DATA.musicUrl = "https://files.catbox.moe/jzbk42.mp3";
+      }
+
+      const cfg = getSavedFirebaseConfig();
+      const statusEl = document.getElementById("syncStatusSubtext");
+      const badgeEl = document.getElementById("firebaseBadgeStatus");
+
+      if (!cfg || !cfg.apiKey || !cfg.projectId) {
+        isFirebaseReady = false;
+        if (statusEl) statusEl.textContent = "নাবিলার জন্মদিনের সন্ধ্যা • লোকাল সিংক সক্রিয়";
+        if (badgeEl) badgeEl.textContent = "লোকাল মোড (কনফিগ দিন)";
+        return;
+      }
+
+      try {
+        const app = getApps().length ? getApps()[0] : initializeApp(cfg);
+        const auth = getAuth(app);
+        await signInAnonymously(auth);
+        firestoreDb = getFirestore(app);
+        isFirebaseReady = true;
+
+        if (statusEl) statusEl.textContent = "নাবিলার জন্মদিনের সন্ধ্যা • Firebase লাইভ সংযুক্ত";
+        if (badgeEl) {
+          badgeEl.textContent = "Firebase লাইভ সক্রিয়";
+          badgeEl.className = "text-[11px] px-2.5 py-1 rounded-full bg-emerald-950/80 text-emerald-300 border border-emerald-700/60";
+        }
+
+        const sharedDocRef = doc(firestoreDb, SHARED_DOC_PATH[0], SHARED_DOC_PATH[1]);
+        onSnapshot(sharedDocRef, snap => {
+          if (!snap.exists()) return;
+          const data = snap.data();
+
+          if (typeof data.musicUrl === "string" && data.musicUrl !== STORY_DATA.musicUrl) {
+            STORY_DATA.musicUrl = data.musicUrl;
+            localStorage.setItem(LOCAL_MUSIC_URL_KEY, data.musicUrl);
+            applyAudioSourceIfPlaying();
+          }
+
+          if (data.analytics && data.analytics.counts) {
+            const base = createEmptyAnalytics();
+            currentAnalytics = {
+              counts: { ...base.counts, ...data.analytics.counts },
+              unlockedLetterIds: Array.isArray(data.analytics.unlockedLetterIds)
+                ? data.analytics.unlockedLetterIds
+                : currentAnalytics.unlockedLetterIds,
+              logs: Array.isArray(data.analytics.logs) ? data.analytics.logs : currentAnalytics.logs
+            };
+            localStorage.setItem(LOCAL_ANALYTICS_KEY, JSON.stringify(currentAnalytics));
+            if (!document.getElementById("adminModalOverlay").classList.contains("hidden") && adminAuthenticated) {
+              renderAdminDashboard();
+            }
+          }
+        });
+      } catch (err) {
+        isFirebaseReady = false;
+        if (statusEl) statusEl.textContent = "নাবিলার জন্মদিনের সন্ধ্যা • লোকাল মোড";
+      }
+    }
+
+    /* ------------------------------------------------------------------------
+       WINTER FOG, ROAD & FLICKERING STREETLIGHT CANVAS
+       ------------------------------------------------------------------------ */
+    const canvas = document.getElementById("atmosphereCanvas");
+    const ctx = canvas.getContext("2d");
+    let sceneStarted = false;
+    let sceneMode = "standing";
+    let roadProgress = 0;
+    let fogParticles = [];
+    let animTick = 0;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    function createFogCloud() {
+      return {
+        x: Math.random() * (window.innerWidth + 300) - 150,
+        y: window.innerHeight * (0.38 + Math.random() * 0.56),
+        rx: 130 + Math.random() * 190,
+        ry: 26 + Math.random() * 44,
+        speedX: (Math.random() * 0.35 + 0.12) * (Math.random() > 0.45 ? 1 : -1),
+        alpha: 0.04 + Math.random() * 0.08
+      };
+    }
+
+    function initFog() {
+      fogParticles = Array.from({ length: 18 }, createFogCloud);
+    }
+
+    function drawWinterRoadAndLamp() {
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+
+      const skyGrad = ctx.createLinearGradient(0, 0, 0, h);
+      skyGrad.addColorStop(0, "#070609");
+      skyGrad.addColorStop(0.55, "#0d1221");
+      skyGrad.addColorStop(1, "#070609");
+      ctx.fillStyle = skyGrad;
+      ctx.fillRect(0, 0, w, h);
+
+      ctx.fillStyle = "rgba(10, 16, 28, 0.72)";
+      for (let i = 0; i < 9; i++) {
+        const tx = (i / 8) * w;
+        const th = 70 + ((i * 37) % 65);
+        ctx.beginPath();
+        ctx.moveTo(tx - 45, h * 0.62);
+        ctx.lineTo(tx, h * 0.62 - th);
+        ctx.lineTo(tx + 45, h * 0.62);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      if (roadProgress > 0) {
+        const roadTopY = h * 0.58;
+        const roadBotY = h;
+        const currentTopY = roadBotY - (roadBotY - roadTopY) * roadProgress;
+
+        const roadGrad = ctx.createLinearGradient(0, currentTopY, 0, roadBotY);
+        roadGrad.addColorStop(0, "#101626");
+        roadGrad.addColorStop(1, "#070911");
+
+        ctx.fillStyle = roadGrad;
+        ctx.beginPath();
+        ctx.moveTo(w * 0.42, currentTopY);
+        ctx.lineTo(w * 0.58, currentTopY);
+        ctx.lineTo(w * 0.96, roadBotY);
+        ctx.lineTo(w * 0.04, roadBotY);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.strokeStyle = "rgba(235, 208, 136, 0.22)";
+        ctx.lineWidth = 2;
+        ctx.setLineDash([12, 14]);
+        ctx.beginPath();
+        ctx.moveTo(w * 0.5, currentTopY + 8);
+        ctx.lineTo(w * 0.5, roadBotY);
+        ctx.stroke();
+        ctx.setLineDash([]);
+      }
+
+      animTick += 0.035;
+      const flicker =
+        0.86 +
+        0.09 * Math.sin(animTick * 2.1) +
+        0.05 * Math.cos(animTick * 5.7);
+
+      const lampX = sceneMode === "bench" ? w * 0.72 : w * 0.78;
+      const lampY = h * 0.24;
+
+      ctx.strokeStyle = "#121929";
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.moveTo(lampX, h * 0.64);
+      ctx.lineTo(lampX, lampY);
+      ctx.stroke();
+
+      const glowRadius = Math.min(w, h) * 0.24 * flicker;
+      const halo = ctx.createRadialGradient(lampX, lampY, 4, lampX, lampY, glowRadius);
+      halo.addColorStop(0, `rgba(255, 226, 135, ${0.42 * flicker})`);
+      halo.addColorStop(0.45, `rgba(212, 175, 55, ${0.15 * flicker})`);
+      halo.addColorStop(1, "rgba(212, 175, 55, 0)");
+      ctx.fillStyle = halo;
+      ctx.beginPath();
+      ctx.arc(lampX, lampY, glowRadius, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = `rgba(255, 240, 180, ${Math.min(1, flicker + 0.1)})`;
+      ctx.beginPath();
+      ctx.arc(lampX, lampY, 6, 0, Math.PI * 2);
+      ctx.fill();
+
+      fogParticles.forEach(p => {
+        p.x += p.speedX;
+        if (p.x - p.rx > w + 140) p.x = -p.rx - 120;
+        if (p.x + p.rx < -140) p.x = w + p.rx + 120;
+
+        const fg = ctx.createRadialGradient(p.x, p.y, 6, p.x, p.y, p.rx);
+        fg.addColorStop(0, `rgba(215, 226, 245, ${p.alpha})`);
+        fg.addColorStop(1, "rgba(215, 226, 245, 0)");
+
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.scale(1, p.ry / p.rx);
+        ctx.fillStyle = fg;
+        ctx.beginPath();
+        ctx.arc(0, 0, p.rx, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+    }
+
+    function renderLoop() {
+      if (sceneStarted && roadProgress < 1) {
+        roadProgress = Math.min(1, roadProgress + 0.025);
+      }
+      drawWinterRoadAndLamp();
+      requestAnimationFrame(renderLoop);
+    }
+
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+    initFog();
+    renderLoop();
+
+    /* ------------------------------------------------------------------------
+       BACKGROUND AUDIO PLAYER
+       ------------------------------------------------------------------------ */
+    const audioEl = document.getElementById("storyAudioPlayer");
+    let isAudioPlaying = false;
+    let fallbackCtx = null;
+    let fallbackTimer = null;
+
+    function startGentleTone() {
+      if (!fallbackCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        fallbackCtx = new AC();
+      }
+      if (fallbackCtx.state === "suspended") fallbackCtx.resume();
+
+      const notes = [196.0, 246.94, 293.66, 392.0, 293.66];
+      let nIdx = 0;
+
+      const playSoftNote = () => {
+        if (!isAudioPlaying) return;
+        const osc = fallbackCtx.createOscillator();
+        const gain = fallbackCtx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(notes[nIdx % notes.length], fallbackCtx.currentTime);
+        gain.gain.setValueAtTime(0.0001, fallbackCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.028, fallbackCtx.currentTime + 0.8);
+        gain.gain.exponentialRampToValueAtTime(0.0001, fallbackCtx.currentTime + 3.5);
+        osc.connect(gain);
+        gain.connect(fallbackCtx.destination);
+        osc.start();
+        osc.stop(fallbackCtx.currentTime + 3.6);
+        nIdx++;
+      };
+
+      playSoftNote();
+      fallbackTimer = setInterval(playSoftNote, 3300);
+    }
+
+    function stopGentleTone() {
+      if (fallbackTimer) {
+        clearInterval(fallbackTimer);
+        fallbackTimer = null;
+      }
+    }
+
+    function setMusicUiState(playing) {
+      isAudioPlaying = playing;
+      document.getElementById("musicBtnIcon").innerHTML = playing
+        ? `<svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>`
+        : `<svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>`;
+      document.getElementById("musicBtnText").textContent = playing ? "সুর চলছে" : "আবহ সংগীত";
+    }
+
+    function applyAudioSourceIfPlaying() {
+      if (STORY_DATA.musicUrl && STORY_DATA.musicUrl.trim() !== "") {
+        stopGentleTone();
+        audioEl.src = STORY_DATA.musicUrl.trim();
+        if (isAudioPlaying) {
+          audioEl.play().catch(() => {});
+        }
+      } else {
+        audioEl.pause();
+        audioEl.removeAttribute("src");
+        if (isAudioPlaying) {
+          startGentleTone();
+        }
+      }
+    }
+
+    window.toggleAudioPlayback = function () {
+      const hasUrl = STORY_DATA.musicUrl && STORY_DATA.musicUrl.trim() !== "";
+      if (hasUrl) {
+        stopGentleTone();
+        if (audioEl.src !== STORY_DATA.musicUrl.trim()) {
+          audioEl.src = STORY_DATA.musicUrl.trim();
+        }
+        if (audioEl.paused) {
+          audioEl.play().then(() => setMusicUiState(true)).catch(() => setMusicUiState(false));
+        } else {
+          audioEl.pause();
+          setMusicUiState(false);
+        }
+      } else {
+        if (!isAudioPlaying) {
+          setMusicUiState(true);
+          startGentleTone();
+        } else {
+          setMusicUiState(false);
+          stopGentleTone();
+        }
+      }
+    };
+
+    /* ------------------------------------------------------------------------
+       STORY FLOW, 5-TAP EVADING BUTTON & DIRECT 18-LETTER TRIGGER
+       ------------------------------------------------------------------------ */
+    let currentStage = "gate";
+    let evadeTapCounter = 0;
+
+    document.getElementById("enterProhoreBtn").textContent = STORY_DATA.openingButtonText;
+    document.getElementById("bdayHeadingText").textContent = STORY_DATA.birthdayTitle;
+    document.getElementById("bdayPoeticText").textContent = STORY_DATA.birthdayPoem;
+
+    const evadeBtnEl = document.getElementById("evadeNearbyBtn");
+    evadeBtnEl.textContent = STORY_DATA.nextPlaceButtonText;
+
+    const nearbyShifts = [
+      "translate(-26px, -15px)",
+      "translate(28px, 14px)",
+      "translate(-22px, 16px)",
+      "translate(24px, -14px)"
+    ];
+
+    function resetEvadeButton() {
+      evadeTapCounter = 0;
+      evadeBtnEl.style.transform = "translate(0px, 0px)";
+    }
+
+    evadeBtnEl.addEventListener("pointerdown", e => {
+      e.preventDefault();
+      e.stopPropagation();
+      evadeTapCounter += 1;
+
+      if (evadeTapCounter < 5) {
+        evadeBtnEl.style.transform = nearbyShifts[(evadeTapCounter - 1) % nearbyShifts.length];
+      } else {
+        resetEvadeButton();
+        enterGreetingSequence();
+      }
+    });
+
+    window.handleOpeningGateTap = function () {
+      document.getElementById("openingGateScreen").classList.add("hidden");
+      document.getElementById("atmosphereCanvas").classList.remove("opacity-0");
+      document.getElementById("sceneVignette").classList.remove("opacity-0");
+      document.getElementById("topHeaderBar").classList.remove("hidden");
+      document.getElementById("mainStoryStage").classList.remove("hidden");
+
+      if (!isAudioPlaying && STORY_DATA.musicUrl) {
+        audioEl.src = STORY_DATA.musicUrl.trim();
+        audioEl.play().then(() => setMusicUiState(true)).catch(() => {});
+      }
+
+      sceneStarted = true;
+      roadProgress = 0.05;
+      sceneMode = "standing";
+      currentStage = "greeting";
+
+      trackEvent("ওপেনিং গেট", "নাবিলা 'এক একান্ত প্রহরে যাওয়া যাক' ট্যাপ করে ভেতরে এসেছে");
+      trackEvent("জন্মদিনের শুভেচ্ছা", "রাস্তা ও চরিত্র ফেড-ইন হয়ে জন্মদিনের শুভেচ্ছা এসেছে");
+
+      const standingWrap = document.getElementById("standingCharactersWrap");
+      setTimeout(() => {
+        standingWrap.classList.remove("opacity-0", "translate-y-3");
+      }, 180);
+
+      document.getElementById("birthdayGreetingCard").classList.remove("hidden");
+      document.getElementById("dialogueBottomBar").classList.add("hidden");
+      resetEvadeButton();
+    };
+
+    function showStandingScene(show) {
+      const standingWrap = document.getElementById("standingCharactersWrap");
+      if (show) {
+        standingWrap.classList.remove("hidden");
+        requestAnimationFrame(() => standingWrap.classList.remove("opacity-0", "translate-y-3"));
+      } else {
+        standingWrap.classList.add("opacity-0", "translate-y-3");
+        setTimeout(() => standingWrap.classList.add("hidden"), 320);
+      }
+    }
+
+    function showBenchScene(show) {
+      const benchWrap = document.getElementById("benchCharactersWrap");
+      if (show) {
+        benchWrap.classList.remove("hidden");
+        requestAnimationFrame(() => benchWrap.classList.remove("opacity-0"));
+      } else {
+        benchWrap.classList.add("opacity-0");
+        setTimeout(() => benchWrap.classList.add("hidden"), 320);
+      }
+    }
+
+    function setStageIndicator(text) {
+      document.getElementById("currentStageIndicator").textContent = text;
+    }
+
+    function enterGreetingSequence() {
+      currentStage = "compliment_choices";
+      sceneMode = "standing";
+
+      document.getElementById("birthdayGreetingCard").classList.add("hidden");
+      showBenchScene(false);
+      showStandingScene(true);
+
+      const bubblesOverlay = document.getElementById("faceToFaceBubblesOverlay");
+      bubblesOverlay.classList.remove("hidden");
+      document.getElementById("dialogueBottomBar").classList.remove("hidden");
+      setStageIndicator("কুয়াশায় মাখা সন্ধ্যা • মুখোমুখি আলাপ");
+
+      const boyWrap = document.getElementById("boyBubbleWrapper");
+      const girlWrap = document.getElementById("girlBubbleWrapper");
+      const girlSpeechBox = document.getElementById("girlSpeechBox");
+      const girlSilentBox = document.getElementById("girlSilentBox");
+      const choicesBox = document.getElementById("girlChoicesContainer");
+
+      boyWrap.classList.remove("opacity-100");
+      boyWrap.classList.add("opacity-0");
+      girlWrap.classList.remove("opacity-100");
+      girlWrap.classList.add("opacity-0");
+      girlSpeechBox.classList.add("hidden");
+      girlSilentBox.classList.add("hidden");
+      choicesBox.innerHTML = "";
+
+      trackEvent("মুখোমুখি কথোপকথন", "হ্যালো ও হাই দিয়ে মুখোমুখি কথোপকথন শুরু হয়েছে");
+
+      document.getElementById("boyBubbleText").textContent = STORY_DATA.initialBoyLine;
+      boyWrap.classList.remove("opacity-0");
+      boyWrap.classList.add("opacity-100");
+
+      setTimeout(() => {
+        document.getElementById("girlBubbleText").textContent = STORY_DATA.initialGirlLine;
+        girlSpeechBox.classList.remove("hidden");
+        girlWrap.classList.remove("opacity-0");
+        girlWrap.classList.add("opacity-100");
+
+        setTimeout(() => {
+          showComplimentAndThreeChoices();
+        }, 850);
+      }, 600);
+    }
+
+    function showComplimentAndThreeChoices() {
+      currentStage = "compliment_choices";
+      const boyWrap = document.getElementById("boyBubbleWrapper");
+      const girlWrap = document.getElementById("girlBubbleWrapper");
+      const girlSpeechBox = document.getElementById("girlSpeechBox");
+      const girlSilentBox = document.getElementById("girlSilentBox");
+      const choicesBox = document.getElementById("girlChoicesContainer");
+
+      document.getElementById("boyBubbleText").textContent = STORY_DATA.complimentBoyLine;
+      boyWrap.classList.remove("opacity-0");
+      boyWrap.classList.add("opacity-100");
+
+      girlSpeechBox.classList.add("hidden");
+      girlSilentBox.classList.add("hidden");
+      girlWrap.classList.remove("opacity-0");
+      girlWrap.classList.add("opacity-100");
+      choicesBox.innerHTML = "";
+
+      STORY_DATA.girlChoices.forEach(choice => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = choice.silent
+          ? "silent-choice-card text-left px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm transition cursor-pointer animate-fade-up"
+          : "formal-glass text-left px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm text-[#f7f3eb] hover:border-[#d4af37] hover:text-[#ebd088] transition cursor-pointer animate-fade-up";
+        btn.textContent = choice.label;
+
+        btn.onclick = () => {
+          choicesBox.innerHTML = "";
+          trackEvent("মুখোমুখি কথোপকথন", `নাবিলার পছন্দ: "${choice.label}"`);
+
+          if (choice.silent) {
+            document.getElementById("girlSilentText").textContent = choice.silentActionText;
+            girlSilentBox.classList.remove("hidden");
+          } else {
+            document.getElementById("girlBubbleText").textContent = choice.girlReply;
+            girlSpeechBox.classList.remove("hidden");
+          }
+
+          setTimeout(() => {
+            document.getElementById("boyBubbleText").textContent = choice.boyReply;
+
+            setTimeout(() => {
+              showShadeProposalStep();
+            }, 1300);
+          }, 650);
+        };
+
+        choicesBox.appendChild(btn);
+      });
+    }
+
+    function showShadeProposalStep() {
+      currentStage = "shade_proposal";
+      sceneMode = "standing";
+      showBenchScene(false);
+      showStandingScene(true);
+      setStageIndicator("গাছের ছায়াতলে বসার প্রস্তাব");
+
+      document.getElementById("girlSpeechBox").classList.add("hidden");
+      document.getElementById("girlSilentBox").classList.add("hidden");
+      document.getElementById("boyBubbleText").textContent = STORY_DATA.shadeProposalBoyLine;
+
+      const choicesBox = document.getElementById("girlChoicesContainer");
+      choicesBox.innerHTML = "";
+
+      const singleBtn = document.createElement("button");
+      singleBtn.type = "button";
+      singleBtn.className =
+        "formal-glass text-left px-4 py-2.5 rounded-2xl text-xs sm:text-sm text-[#f7f3eb] hover:border-[#d4af37] hover:text-[#ebd088] transition cursor-pointer animate-fade-up";
+      singleBtn.textContent = STORY_DATA.shadeSingleReply;
+      singleBtn.onclick = () => {
+        choicesBox.innerHTML = "";
+        document.getElementById("girlBubbleText").textContent = STORY_DATA.shadeSingleReply;
+        document.getElementById("girlSpeechBox").classList.remove("hidden");
+        trackEvent("মুখোমুখি কথোপকথন", `নাবিলা ছায়াতলে বসতে রাজি হয়েছে: "${STORY_DATA.shadeSingleReply}"`);
+
+        setTimeout(() => {
+          enterBenchScene();
+        }, 600);
+      };
+      choicesBox.appendChild(singleBtn);
+    }
+
+    function enterBenchScene() {
+      currentStage = "bench_talk";
+      sceneMode = "bench";
+      setStageIndicator("ল্যাম্পপোস্টের নিচে বেঞ্চ");
+
+      showStandingScene(false);
+      setTimeout(() => {
+        showBenchScene(true);
+      }, 220);
+
+      trackEvent("ল্যাম্পপোস্ট বেঞ্চ দৃশ্য", "ল্যাম্পপোস্টের নিচে বেঞ্চে বসেছে");
+
+      document.getElementById("girlSpeechBox").classList.add("hidden");
+      document.getElementById("girlSilentBox").classList.add("hidden");
+      document.getElementById("boyBubbleText").textContent = STORY_DATA.benchBoyLine;
+
+      const choicesBox = document.getElementById("girlChoicesContainer");
+      choicesBox.innerHTML = "";
+
+      const yesBtn = document.createElement("button");
+      yesBtn.type = "button";
+      yesBtn.className =
+        "formal-glass text-left px-4 py-2.5 rounded-2xl text-xs sm:text-sm text-[#f7f3eb] hover:border-[#d4af37] hover:text-[#ebd088] transition cursor-pointer animate-fade-up";
+      yesBtn.textContent = STORY_DATA.benchYesReply;
+      yesBtn.onclick = () => {
+        choicesBox.innerHTML = "";
+        trackEvent("ল্যাম্পপোস্ট বেঞ্চ দৃশ্য", `নাবিলা বলেছে: "${STORY_DATA.benchYesReply}"`);
+        openLettersOverlay();
+      };
+      choicesBox.appendChild(yesBtn);
+
+      const noBtn = document.createElement("button");
+      noBtn.type = "button";
+      noBtn.className =
+        "formal-glass text-left px-4 py-2.5 rounded-2xl text-xs sm:text-sm text-rose-200/90 hover:border-rose-400/50 transition cursor-pointer animate-fade-up";
+      noBtn.textContent = STORY_DATA.benchNoReply;
+      noBtn.onclick = () => {
+        choicesBox.innerHTML = "";
+        document.getElementById("girlBubbleText").textContent = STORY_DATA.benchNoReply;
+        document.getElementById("girlSpeechBox").classList.remove("hidden");
+        trackEvent("ল্যাম্পপোস্ট বেঞ্চ দৃশ্য", `নাবিলা বলেছে: "${STORY_DATA.benchNoReply}"`);
+
+        setTimeout(() => {
+          document.getElementById("boyBubbleText").textContent = STORY_DATA.benchNoBoyReaction;
+          const boloBtn = document.createElement("button");
+          boloBtn.type = "button";
+          boloBtn.className =
+            "formal-glass text-left px-4 py-2.5 rounded-2xl text-xs sm:text-sm text-[#ebd088] hover:border-[#d4af37] transition cursor-pointer animate-fade-up";
+          boloBtn.textContent = STORY_DATA.benchYesReply;
+          boloBtn.onclick = () => {
+            choicesBox.innerHTML = "";
+            trackEvent("ল্যাম্পপোস্ট বেঞ্চ দৃশ্য", `নাবিলা শেষ পর্যন্ত বলেছে: "${STORY_DATA.benchYesReply}"`);
+            openLettersOverlay();
+          };
+          choicesBox.appendChild(boloBtn);
+        }, 550);
+      };
+      choicesBox.appendChild(noBtn);
+    }
+
+    window.handleNormalBackNavigation = function () {
+      if (currentStage === "bench_talk") {
+        showShadeProposalStep();
+      } else if (currentStage === "shade_proposal") {
+        showComplimentAndThreeChoices();
+      } else {
+        document.getElementById("faceToFaceBubblesOverlay").classList.add("hidden");
+        document.getElementById("dialogueBottomBar").classList.add("hidden");
+        document.getElementById("birthdayGreetingCard").classList.remove("hidden");
+        currentStage = "greeting";
+        resetEvadeButton();
+      }
+    };
+
+    /* ------------------------------------------------------------------------
+       18 VINTAGE ENVELOPES OVERLAY (ONLY LETTER 1 OPEN, LETTERS 2-18 LOCKED)
+       ------------------------------------------------------------------------ */
+    let currentLockedLetter = null;
+
+    function isLetterUnlocked(letter) {
+      if (!letter.locked) return true;
+      return currentAnalytics.unlockedLetterIds.includes(letter.id);
+    }
+
+    window.openLettersOverlay = function () {
+      currentStage = "letters";
+      trackEvent("১৮টি চিঠির পাতা", "১৮টি চিঠির পপ-আপ ওভারলে খুলেছে");
+      const overlay = document.getElementById("lettersPopUpOverlay");
+      overlay.classList.remove("hidden");
+      overlay.scrollTop = 0;
+      returnToLettersGridView();
+    };
+
+    window.closeLettersOverlay = function () {
+      document.getElementById("lettersPopUpOverlay").classList.add("hidden");
+      enterBenchScene();
+    };
+
+    window.returnToLettersGridView = function () {
+      document.getElementById("openLetterView").classList.add("hidden");
+      document.getElementById("lockedLetterView").classList.add("hidden");
+      document.getElementById("lettersGridView").classList.remove("hidden");
+      renderEighteenLetterCards();
+    };
+
+    function renderEighteenLetterCards() {
+      const container = document.getElementById("lettersGridCards");
+      container.innerHTML = "";
+
+      STORY_DATA.letters.forEach((letter, index) => {
+        const unlocked = isLetterUnlocked(letter);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.style.animationDelay = `${index * 24}ms`;
+        btn.onclick = () => onLetterCardClick(letter);
+
+        if (unlocked) {
+          btn.className =
+            "animate-pop-envelope vintage-envelope-open p-4 pt-6 rounded-xl text-left flex flex-col justify-between gap-3 min-h-[138px] hover:-translate-y-1 transition-all duration-200 cursor-pointer group";
+          btn.innerHTML = `
+            <div class="relative z-10 flex items-center justify-between w-full">
+              <span class="text-[10px] font-bold tracking-wider text-amber-950 bg-amber-900/15 px-2 py-0.5 rounded-md border border-amber-900/20">
+                ${letter.badge || `চিঠি ${String(letter.id).padStart(2, "0")}`}
+              </span>
+              <span class="wax-seal-badge w-6 h-6 rounded-full flex items-center justify-center text-[#fef08a] text-[10px] font-serif-bn">
+                ✦
+              </span>
+            </div>
+            <div class="relative z-10">
+              <h3 class="font-serif-bn text-xs sm:text-sm font-bold text-[#24180d] leading-snug">
+                ${letter.title}
+              </h3>
+              <span class="text-[11px] font-semibold text-amber-900 mt-1.5 inline-block group-hover:translate-x-0.5 transition-transform">
+                খুলে পড়ুন →
+              </span>
+            </div>
+          `;
+        } else {
+          btn.className =
+            "animate-pop-envelope vintage-envelope-locked p-4 pt-6 rounded-xl flex flex-col items-center justify-center gap-2 min-h-[138px] hover:-translate-y-1 hover:border-[#d4af37]/60 transition-all duration-200 cursor-pointer group";
+          btn.innerHTML = `
+            <div class="relative z-10 wax-seal-badge w-10 h-10 rounded-full flex items-center justify-center text-[#ebd088] group-hover:scale-105 transition-transform">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+              </svg>
+            </div>
+            <span class="relative z-10 font-serif-bn text-xs font-semibold tracking-widest text-[#d6c3a5] group-hover:text-[#ebd088]">
+              খাম #${String(letter.id).padStart(2, "0")}
+            </span>
+          `;
+        }
+
+        container.appendChild(btn);
+      });
+    }
+
+    function onLetterCardClick(letter) {
+      const statKey = letter.locked
+        ? `চিঠি ${String(letter.id).padStart(2, "0")} (লক করা)`
+        : `চিঠি ${String(letter.id).padStart(2, "0")}: ${letter.title}`;
+
+      trackEvent(statKey, `নাবিলা "${statKey}" খামে ঢুকেছে`);
+
+      document.getElementById("lettersGridView").classList.add("hidden");
+      document.getElementById("openLetterView").classList.add("hidden");
+      document.getElementById("lockedLetterView").classList.add("hidden");
+
+      if (isLetterUnlocked(letter)) {
+        document.getElementById("readerLetterDate").textContent = letter.date;
+        document.getElementById("readerLetterTitle").textContent = letter.title;
+        document.getElementById("readerLetterBody").textContent = letter.content;
+        document.getElementById("readerLetterSign").textContent = letter.signature;
+        document.getElementById("openLetterView").classList.remove("hidden");
+      } else {
+        currentLockedLetter = letter;
+        document.getElementById("lockedCardNumberTag").textContent = `গোপন খাম #${String(letter.id).padStart(2, "0")}`;
+        document.getElementById("lockedPasskeyInput").value = "";
+        document.getElementById("lockedPasskeyFeedback").textContent = "";
+        document.getElementById("lockedLetterView").classList.remove("hidden");
+      }
+    }
+
+    window.verifyLockedLetterPasskey = function (e) {
+      e.preventDefault();
+      if (!currentLockedLetter) return;
+
+      const typedKey = document.getElementById("lockedPasskeyInput").value.trim();
+      const feedback = document.getElementById("lockedPasskeyFeedback");
+
+      if (!typedKey) {
+        feedback.textContent = "অনুগ্রহ করে হাতে পাওয়া পাসকিটি লিখুন।";
+        return;
+      }
+
+      if (typedKey === currentLockedLetter.passkey) {
+        const next = {
+          counts: { ...currentAnalytics.counts },
+          unlockedLetterIds: [...currentAnalytics.unlockedLetterIds],
+          logs: [...currentAnalytics.logs]
+        };
+        if (!next.unlockedLetterIds.includes(currentLockedLetter.id)) {
+          next.unlockedLetterIds.push(currentLockedLetter.id);
+        }
+        persistAnalytics(next);
+        trackEvent(
+          `চিঠি ${String(currentLockedLetter.id).padStart(2, "0")} (লক করা)`,
+          `সঠিক পাসকি দিয়ে চিঠি #${String(currentLockedLetter.id).padStart(2, "0")} আনলক করেছে!`
+        );
+        onLetterCardClick(currentLockedLetter);
+      } else {
+        feedback.textContent = "পাসকিটি সঠিক নয়। অপেক্ষার প্রহর শেষ হলে সঠিক পাসকি দিয়ে চেষ্টা করুন।";
+      }
+    };
+
+    /* ------------------------------------------------------------------------
+       ADMIN PANEL (PIN: 2026) & FIREBASE SYNC
+       ------------------------------------------------------------------------ */
+    let adminAuthenticated = false;
+
+    window.openAdminModal = function () {
+      document.getElementById("adminModalOverlay").classList.remove("hidden");
+      document.getElementById("adminPinError").textContent = "";
+      if (adminAuthenticated) {
+        renderAdminDashboard();
+      } else {
+        document.getElementById("adminLoginBox").classList.remove("hidden");
+        document.getElementById("adminDashboardBody").classList.add("hidden");
+        document.getElementById("adminPinInput").value = "";
+      }
+    };
+
+    window.closeAdminModal = function () {
+      document.getElementById("adminModalOverlay").classList.add("hidden");
+    };
+
+    window.handleAdminLogin = function (e) {
+      e.preventDefault();
+      const pin = document.getElementById("adminPinInput").value.trim();
+      if (pin === ADMIN_PIN) {
+        adminAuthenticated = true;
+        renderAdminDashboard();
+      } else {
+        document.getElementById("adminPinError").textContent = "ভুল পিন! সঠিক অ্যাডমিন পিন দিন।";
+      }
+    };
+
+    window.logoutAdminSession = function () {
+      adminAuthenticated = false;
+      document.getElementById("adminDashboardBody").classList.add("hidden");
+      document.getElementById("adminLoginBox").classList.remove("hidden");
+    };
+
+    window.saveRemoteMusicLink = function () {
+      const urlVal = document.getElementById("adminMusicUrlInput").value.trim();
+      STORY_DATA.musicUrl = urlVal;
+      localStorage.setItem(LOCAL_MUSIC_URL_KEY, urlVal);
+
+      if (isFirebaseReady && firestoreDb) {
+        setDoc(
+          doc(firestoreDb, SHARED_DOC_PATH[0], SHARED_DOC_PATH[1]),
+          { musicUrl: urlVal, updatedAt: Date.now() },
+          { merge: true }
+        ).catch(() => {});
+      }
+
+      applyAudioSourceIfPlaying();
+      document.getElementById("adminMusicSaveMsg").textContent = urlVal
+        ? "আবহ সংগীত লিংক সেভ ও সিংক করা হয়েছে!"
+        : "আবহ সংগীত লিংক খালি করা হয়েছে।";
+    };
+
+    window.saveFirebaseConfigFromAdmin = function () {
+      const rawCfg = document.getElementById("adminFirebaseConfigInput").value.trim();
+      const msgEl = document.getElementById("adminFirebaseSaveMsg");
+      try {
+        const parsed = JSON.parse(rawCfg);
+        if (!parsed.apiKey || !parsed.projectId) {
+          msgEl.textContent = "কনফিগে apiKey এবং projectId থাকা আবশ্যক।";
+          return;
+        }
+        localStorage.setItem(LOCAL_FIREBASE_CFG_KEY, JSON.stringify(parsed));
+        msgEl.textContent = "Firebase কনফিগারেশন সেভ হয়েছে! লাইভ সিংক চালু করা হচ্ছে...";
+        initFirebaseSync();
+      } catch (err) {
+        msgEl.textContent = "সঠিক JSON ফরম্যাটে Firebase কনফিগ পেস্ট করুন।";
+      }
+    };
+
+    window.resetAdminStatistics = function () {
+      persistAnalytics(createEmptyAnalytics());
+      renderAdminDashboard();
+    };
+
+    function renderAdminDashboard() {
+      document.getElementById("adminLoginBox").classList.add("hidden");
+      document.getElementById("adminDashboardBody").classList.remove("hidden");
+      document.getElementById("adminMusicUrlInput").value = STORY_DATA.musicUrl || "";
+      document.getElementById("adminMusicSaveMsg").textContent = "";
+      document.getElementById("adminFirebaseSaveMsg").textContent = "";
+
+      const savedCfg = getSavedFirebaseConfig();
+      if (savedCfg && !document.getElementById("adminFirebaseConfigInput").value) {
+        document.getElementById("adminFirebaseConfigInput").value = JSON.stringify(savedCfg);
+      }
+
+      const sortedAll = Object.entries(currentAnalytics.counts).sort((a, b) => b[1] - a[1]);
+      const topAny = sortedAll[0] || ["কোনো তথ্য নেই", 0];
+      document.getElementById("adminTopVisitedName").textContent = topAny[0];
+      document.getElementById("adminTopVisitedCount").textContent = `${topAny[1]} বার দেখা হয়েছে`;
+
+      const sortedLetters = sortedAll.filter(([k]) => k.startsWith("চিঠি "));
+      const topLet = sortedLetters[0] || ["কোনো চিঠি খোলা হয়নি", 0];
+      document.getElementById("adminTopLetterName").textContent = topLet[0];
+      document.getElementById("adminTopLetterCount").textContent = `${topLet[1]} বার খোলা হয়েছে`;
+
+      const rankedListEl = document.getElementById("adminRankedVisitsList");
+      rankedListEl.innerHTML = "";
+      const maxVal = Math.max(1, ...sortedAll.map(([, c]) => c));
+
+      sortedAll.forEach(([label, count]) => {
+        const pct = Math.round((count / maxVal) * 100);
+        const row = document.createElement("div");
+        row.className = "flex flex-col gap-1 py-1";
+        row.innerHTML = `
+          <div class="flex items-center justify-between text-xs">
+            <span class="text-slate-200 truncate pr-2">${label}</span>
+            <span class="text-[#ebd088] font-semibold shrink-0">${count} বার</span>
+          </div>
+          <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-[#d4af37] to-[#ebd088] rounded-full" style="width: ${pct}%"></div>
+          </div>
+        `;
+        rankedListEl.appendChild(row);
+      });
+
+      const logListEl = document.getElementById("adminActivityLogList");
+      logListEl.innerHTML = "";
+      if (currentAnalytics.logs.length === 0) {
+        logListEl.innerHTML = `<p class="text-slate-500">এখনো কোনো কার্যক্রম রেকর্ড হয়নি।</p>`;
+      } else {
+        currentAnalytics.logs.forEach(item => {
+          const row = document.createElement("div");
+          row.className = "p-2.5 rounded-xl bg-[#0d121e] border border-slate-800/80 flex items-center justify-between gap-2";
+          row.innerHTML = `
+            <span class="text-slate-200">${item.text}</span>
+            <span class="text-[10px] text-slate-500 shrink-0">${item.time}</span>
+          `;
+          logListEl.appendChild(row);
+        });
+      }
+
+      const passkeysGrid = document.getElementById("adminLockedPasskeysGrid");
+      passkeysGrid.innerHTML = "";
+      STORY_DATA.letters.filter(l => l.locked).forEach(l => {
+        const box = document.createElement("div");
+        box.className = "p-2 rounded-xl bg-[#0d121e] border border-[#d4af37]/20 flex items-center justify-between";
+        box.innerHTML = `
+          <span class="text-slate-400">খাম #${String(l.id).padStart(2, "0")}</span>
+          <span class="font-mono text-[#ebd088] select-all">${l.passkey}</span>
+        `;
+        passkeysGrid.appendChild(box);
+      });
+    }
+
+    initFirebaseSync();
+  </script>
+</body>
+</html>
